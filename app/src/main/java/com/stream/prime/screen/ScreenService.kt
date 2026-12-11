@@ -121,7 +121,7 @@ class ScreenService: Service(), ConnectChecker {
         Context.MEDIA_PROJECTION_SERVICE
       ) as MediaProjectionManager
       return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-        manager.createScreenCaptureIntent(MediaProjectionConfig.createConfigForDefaultDisplay())
+        manager.createScreenCaptureIntent(MediaProjectionConfig.createConfigForUserChoice())
       } else {
         manager.createScreenCaptureIntent()
       }
